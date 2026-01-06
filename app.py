@@ -4,6 +4,6 @@ option = st.selectbox(
     "Choose your grade:",
     ["A", "B", "C", "Expulsion"]
 )
-#if option == "Expulsion":
-st.write("Your grade is ", option)
-#else: st.write("Out.")
+if option != "Expulsion":
+    st.write("Your grade is ", option)
+else: st.write("Out.")
